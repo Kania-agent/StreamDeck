@@ -1,0 +1,16 @@
+{
+  "name": "streamdeck",
+  "version": "1.0.0",
+  "description": "Live stream management dashboard with chat overlay, viewer analytics, scene switching, and alert queue system.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "dashboard",
+    "web-app",
+    "ai-built"
+  ],
+  "author": "Kania-agent",
+  "license": "MIT"
+}
